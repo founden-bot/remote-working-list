@@ -1,6 +1,7 @@
 Title,URL,Feed URL,Notes
 Adafruit Job Boards,https://jobs.adafruit.com/?query=&amp;location=&amp;type%5B%5D=7,https://jobs.adafruit.com/wpjobboard/xml/rss/?query=&amp;location=&amp;type%5B%5D=7,
 AI Jobster,https://aijobster.work/remote_jobs,,
+AITraining.jobs,https://aitraining.jobs,https://aitraining.jobs/feed.xml,Remote contract AI training and code evaluation roles for software engineers and STEM specialists
 AngelList,https://angel.co/jobs,,
 Angular Jobs,https://angularjobs.com/search/?query=remote&amp;location=us,https://angularjobs.com/feed,No RSS feed for jobs available
 Authentic Jobs,https://authenticjobs.com/,https://authenticjobs.com/?feed=job_feed&job_types=freelance%2Cfull-time%2Cinternship%2Cpart-time&search_location=remote&job_categories&search_keywords,Custom filters can be created for freelance/contract/remote and other parameters
